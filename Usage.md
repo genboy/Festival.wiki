@@ -11,8 +11,6 @@
   
   ### Updates
   
-  
-  
   ##### !Before update always copy your config.yml and areas.json files to a save place, with this you can revert your 
   #### Create area
   First command '/fe pos1' and tab a block for position 1, 
