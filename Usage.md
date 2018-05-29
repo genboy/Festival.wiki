@@ -10,15 +10,18 @@
   
   
   ### Updates
-  
-  ##### !Before update always copy your config.yml and areas.json files to a save place, with this you can revert your 
+  Updates can be downloaded from the [Poggit Festival page](https://poggit.pmmp.io/ci/genboy/Festival/) and from [the Festival repo release page](https://github.com/genboy/Festival/releases) @ [Github](https://github.com/genboy/Festival)
+  ##### !Before update always copy your config.yml and areas.json files to a save place, with this you can revert your  festival area setup.
+ 
   #### Create area
-  First command '/fe pos1' and tab a block for position 1, 
-  then command '/fe pos2' and ab a block to set position2, 
-  these are the endpoints of the area longest diagonal.
+  - First command '/fe pos1' and tab a block for position 1
+  - then command '/fe pos2' and ab a block to set position 2 
 
-	/fe pos1
-	/fe pos2
+These are the endpoints of the area longest diagonal.
+
+	 /fe pos1
+
+	 /fe pos2
 
 
   Then name/save the selected area
@@ -27,24 +30,24 @@
 
   Now the area is ready to use
   
-  You might want to set or edit the area description line
+  You might want to set or edit the area description line, or make it empty to hide it.
   
     /fe desc <AREANAME> <description>
 
 
   #### Set area flags 
   
-    Festival v1.0.1-11 introduced a fast toggle for flags:
+  Festival v1.0.1-11 introduced a fast toggle for flags:
   
       /fe <god/build/touch/effects/drop/msg/pass/perms> <AREANAME>
 
   
-    Area flag defaults are set in the config.yml), server defaults and world specific default flag. 
-    The basic command to control area flags:
+  Area flag defaults are set in the config.yml; server defaults and world specific flag defaults. 
+  The basic command to control area flags:
   
 	  /fe flag(f) <AREANAME> <god/build/touch/effects/drop/msg/pass/perms> <true/false>
   
-    Area flag listing
+  Area flag listing
   
       /fe flag <AREANAME> list
   
