@@ -1,3 +1,8 @@
+### Create area's, manage flags and run commmands attachted to area events.
+![Festival command usage overview](https://genboy.net/wp-content/uploads/2018/06/festival_usage_1.0.6-13.png)
+###### Copyright [Genboy](https://genboy.net) 2018
+
+
   #### Create area
   - First command '/fe pos1' and tab a block for position 1
   - then command '/fe pos2' and ab a block to set position 2 
